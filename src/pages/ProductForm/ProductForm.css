@@ -1,0 +1,98 @@
+.fx-add-item-container {
+    padding: 24px 60px;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.fx-form-header {
+    margin-bottom: 60px;
+}
+
+.fx-circle-back {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #E5E5E5;
+    background: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    color: #6C6C6C;
+    margin-bottom: 30px;
+}
+
+.fx-page-title {
+    font-size: 44px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.fx-item-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    max-width: 1000px;
+}
+
+.fx-form-field {
+    margin-bottom: 40px;
+}
+
+.fx-form-field label, .fx-image-label {
+    display: block;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.fx-form-field input {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #E5E5E5;
+    border-radius: 4px;
+    padding: 0 20px;
+    font-size: 16px;
+    color: #CDCDCD;
+}
+
+.fx-upload-dropzone {
+    width: 100%;
+    height: 250px;
+    border: 2px dashed #CDCDCD;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.fx-cloud-icon-box {
+    font-size: 80px;
+    color: #FEAF00;
+}
+
+.fx-preview-img {
+    max-height: 90%;
+    border-radius: 8px;
+}
+
+.fx-form-footer {
+    grid-column: span 2;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.fx-btn-save-item {
+    background-color: #FEAF00;
+    color: #fff;
+    border: none;
+    width: 250px;
+    height: 60px;
+    font-size: 24px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(254, 175, 0, 0.3);
+}

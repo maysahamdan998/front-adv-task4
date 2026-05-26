@@ -1,0 +1,71 @@
+/* src/components/DeleteModal/DeleteModal.css */
+
+/* طبقة التعتيم الخلفية الزجاجية النظيفة */
+.fx-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    
+    /* التعديل المأخوذ من فيغما */
+    background: #00000080; /* لون أسود بنسبة شفافية 50% */
+    backdrop-filter: blur(10px); /* تأثير ضبابي قوي ونظيف للخلفية */
+    -webkit-backdrop-filter: blur(30px); /* لضمان عمل التأثير على متصفحات سفاري وآيفون */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* الكارت الأبيض المرفوع في المنتصف */
+.fx-modal-card {
+    background-color: #ffffff;
+    padding: 50px 60px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2); /* زيادة الظل ليناسب عمق الخلفية الضبابية */
+    text-align: center;
+    max-width: 580px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+/* نص السؤال العلوي العريض */
+.fx-modal-text {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 35px 0;
+    letter-spacing: 0.5px;
+    font-family: sans-serif;
+}
+
+/* توزيع أزرار Yes و No بجانب بعضهما */
+.fx-modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 40px; 
+}
+
+/* الأزرار الصفراء الأنيقة المأخوذة من Figma */
+.fx-btn-modal-yes, .fx-btn-modal-no {
+    background-color: #FEAF00;
+    color: #ffffff;
+    border: none;
+    padding: 12px 0;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 135px; /* عرض ثابت ليتطابق الزرين تماماً */
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.fx-btn-modal-yes:hover, .fx-btn-modal-no:hover {
+    background-color: #e59d00;
+}
+
+.fx-btn-modal-yes:active, .fx-btn-modal-no:active {
+    transform: scale(0.96); /* تأثير ضغطة خفيف */
+}

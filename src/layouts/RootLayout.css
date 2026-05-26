@@ -1,0 +1,128 @@
+/* RootLayout.css */
+
+.fx-main-wrapper {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+}
+
+.fx-sidebar-container {
+    width: 270px;
+    background-color: #F2EAE1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 0;
+    flex-shrink: 0;
+}
+
+.fx-logo-section {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-left: 5px solid #FEAF00; /* الخط الأصفر الصغير بجانب اللوجو */
+    padding-left: 10px;
+}
+
+.fx-user-profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.fx-avatar-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.fx-user-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* قائمة الروابط */
+.fx-nav-menu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 15px;
+}
+
+.fx-nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: #000;
+    border-radius: 4px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.fx-active-link {
+    background-color: #FEAF00;
+}
+
+.fx-logout-btn {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+
+/* منطقة المحتوى والنافبار */
+.fx-right-layout {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+        background-color: #F8F9FA;
+    
+    height: 100vh;
+}
+
+.fx-top-navbar {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    padding: 0 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.fx-search-bar {
+    width: 50%;
+    padding: 10px 20px;
+    border: 1px solid #E5E5E5;
+    border-radius: 8px;
+    outline: none;
+}
+
+.fx-page-content {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.fx-main-wrapper {
+    display: flex;
+    width: 100vw;
+    height: 100vh; 
+    overflow: hidden; 
+}
+
+.fx-right-layout {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%; 
+    overflow-y: auto;}

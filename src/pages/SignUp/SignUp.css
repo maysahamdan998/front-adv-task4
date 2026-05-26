@@ -1,0 +1,45 @@
+@import "../SignIn/SignIn.css"; 
+
+.fx-signup-card {
+    max-width: 615px; 
+}
+
+.fx-input-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.fx-input-row .fx-input-group {
+    flex: 1;
+}
+
+.fx-profile-upload-box {
+    width: 75px;
+    height: 75px;
+    border: 1px dashed #FEAF00;
+    border-radius: 6px;
+    background-color: #F8F9FA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: background 0.2s;
+}
+
+.fx-profile-upload-box:hover {
+    background-color: #FFF9EC;
+}
+
+.fx-profile-preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fx-upload-icon-wrapper {
+    color: #FEAF00;
+    font-size: 20px;
+    font-weight: bold;
+}

@@ -1,0 +1,184 @@
+
+.fx-add-product-container {
+    padding: 40px;
+    background-color: #ffffff;
+    min-height: calc(100vh - 70px);
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.fx-form-header-row {
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.fx-circle-back-btn {
+    margin-bottom: 30px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #E5E5E5;
+    background-color: #ffffff;
+    color: #6C6C6C;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    padding-bottom: 4px;
+}
+
+.fx-circle-back-btn:hover {
+    border-color: #FEAF00;
+    color: #FEAF00;
+}
+
+.fx-page-title {
+    font-size: 44px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.fx-add-product-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.fx-form-left-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.fx-form-right-side {
+    display: flex;
+    flex-direction: column;
+}
+
+.fx-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fx-form-group label, .fx-upload-label {
+    font-size: 28px;
+    font-weight: 500;
+    color: #6C6C6C;
+    margin: 0;
+}
+
+.fx-form-group input {
+    width: 100%;
+    height: 55px;
+    border: 1px solid #CDCDCD;
+    border-radius: 8px;
+    padding: 0 20px;
+    font-size: 16px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.fx-form-group input::placeholder {
+    color: #CDCDCD;
+}
+
+.fx-product-image-upload-card {
+    width: 100%;
+    height: 240px;
+    border: 2px dashed #CDCDCD;
+    border-radius: 12px;
+    background: #F8F8FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.fx-cloud-vector-icon {
+    font-size: 70px;
+    color: #FEAF00;
+    font-weight: bold;
+    user-select: none;
+}
+
+/* حاوية المعاينة عند رفع صورة */
+.fx-preview-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fx-product-box-preview {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.fx-image-change-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 12px;
+}
+
+/* سطر التموضع السفلي لزر الحفظ */
+.fx-form-submit-full-row {
+    grid-column: span 2;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* زر الحفظ البرتقالي */
+.fx-btn-submit-product {
+    background-color: #FEAF00;
+    color: #ffffff;
+    border: none;
+    width: 220px;
+    height: 55px;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.fx-btn-submit-product:hover {
+    background-color: #e09a00;
+}
+
+.fx-btn-submit-product:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/* رسائل الخطأ */
+.fx-auth-error-message {
+    background-color: #ffeef0;
+    color: #ff0000;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 1100px;
+    box-sizing: border-box;
+}

@@ -1,0 +1,125 @@
+
+.fx-auth-gradient-bg {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #FFD000 0%, #FFAA00 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.fx-auth-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 475px;
+    border-radius: 20px;
+    padding: 40px 35px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.fx-auth-logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+.fx-logo-x {
+    color: #FFAA00;
+    margin-left: 2px;
+}
+
+.fx-auth-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #222222;
+    margin: 0 0 10px 0;
+}
+
+.fx-auth-subtitle {
+    font-size: 13px;
+    color: #CDCDCD;
+    margin: 0 0 35px 0;
+}
+
+.fx-auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.fx-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fx-input-group label {
+    font-size: 14px;
+    color: #6C6C6C;
+    font-weight: 500;
+}
+
+.fx-input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #E5E5E5;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.fx-input-group input:focus {
+    border-color: #FFAA00;
+}
+
+.fx-btn-auth-submit {
+    background-color: #FEAF00;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+    transition: background 0.2s;
+}
+
+.fx-btn-auth-submit:hover {
+    background-color: #e59d00;
+}
+
+.fx-auth-footer {
+    font-size: 13px;
+    color: #6C6C6C;
+    margin-top: 25px;
+}
+
+.fx-auth-link {
+    color: #FEAF00;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.fx-auth-error-message {
+    background-color: #FFE6E6;
+    color: #FF0000;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    text-align: left;
+    border-left: 4px solid #FF0000;
+}
